@@ -1,12 +1,12 @@
 {
-  "retrieved_at_utc": "20261129T182747466643Z",
+  "retrieved_at_utc": "20261130T183023189652Z",
   "endpoint": "https://gis.cdc.gov/flu2/PostPhase02StackedColumnChartDataDownload",
   "geography": "National",
   "laboratories": "Clinical",
   "seasons": [
     {
       "label": "2026-27",
-      "rows": 6,
+      "rows": 7,
       "request": {
         "AppVersion": "Public",
         "DatasourceDT": [
@@ -32,9 +32,9 @@
       },
       "last_observation": [
         2026,
-        45
+        46
       ],
-      "report_url": "https://www.cdc.gov/fluview/surveillance/2026-week-45.html"
+      "report_url": "https://www.cdc.gov/fluview/surveillance/2026-week-46.html"
     },
     {
       "label": "2025-26",
