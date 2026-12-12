@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "20261211T091744185398Z",
+  "retrieved_at_utc": "20261212T094537689728Z",
   "endpoint": "https://gis.cdc.gov/flu2/PostPhase02StackedColumnChartDataDownload",
   "seasons": [
     "2026-27",
@@ -101,6 +101,18 @@
       "yearweek": 202647,
       "seasonid": 66,
       "label": "47"
+    },
+    {
+      "mmwrid": 3388,
+      "weekend": "2026-12-05",
+      "weekendlabel": "Dec 05, 2026",
+      "weekendlabel2": "Dec-05-2026",
+      "weeknumber": 48,
+      "weekstart": "2026-11-29",
+      "year": 2026,
+      "yearweek": 202648,
+      "seasonid": 66,
+      "label": "48"
     },
     {
       "mmwrid": 3327,
@@ -756,7 +768,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_01_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -825,7 +837,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_02_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -896,7 +908,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_03_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -969,7 +981,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_04_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -1040,7 +1052,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_05_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -1110,7 +1122,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_06_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -1179,7 +1191,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_07_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -1250,7 +1262,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_08_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -1320,7 +1332,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_09_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
@@ -1389,7 +1401,7 @@
         {
           "season": "2026-27",
           "file": "clinical_hhs_10_2026-27.csv",
-          "rows": 8,
+          "rows": 9,
           "request": {
             "AppVersion": "Public",
             "DatasourceDT": [
